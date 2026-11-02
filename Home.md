@@ -9,7 +9,7 @@ Welcome to the Curso-OPO-BFT06 wiki!
 
 ---
 
-## 1. Identificación de la oposición
+# 1. Identificación de la oposición
 
 - **Administración:** Comunidad Autónoma de la Región de Murcia (CARM).
 - **Cuerpo:** Técnico.
