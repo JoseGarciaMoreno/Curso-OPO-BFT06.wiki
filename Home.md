@@ -10,11 +10,11 @@ Preparación de la oposición de acceso libre al Cuerpo Técnico, Escala de Arqu
 
 ACCESO AL CURSO
 
-1. **[Tabla de contenidos](Tabla-de-contenidos)**
+1. [Tabla de contenidos](Tabla-de-contenidos)
    - Programa oficial completo: 17 temas comunes y 55 específicos.
    - Enlaces a los documentos oficiales de cada materia.
 
-2. **[UD1 — Contenidos comunes](UD1-Contenidos-comunes)**
+2. [UD1 — Contenidos comunes](UD1-Contenidos-comunes)
    - Material de estudio, normativa, preguntas oficiales, test y ejercicios prácticos.
 
 ## DOCUMENTACIÓN OFICIAL DE LA CONVOCATORIA
@@ -24,6 +24,22 @@ ACCESO AL CURSO
 - [Programa de materias comunes](https://empleopublico.carm.es/publicaciones/37778.pdf)
 - [Programa de materias específicas](https://empleopublico.carm.es/publicaciones/37779.pdf)
 - [Ficha oficial de la convocatoria](https://empleopublico.carm.es/web/pagina?IDCONTENIDO=2340&IDTIPO=200&CODIGO_CUERPO=BFT06&CODIGO_CONVOCATORIA=BFT06L24&TIPO_ACCESO=L)
+
+**Documentación oficial y temario**
+
+El programa consta de **72 temas: 17 comunes y 55 específicos**.
+
+| Documento | Contenido | Enlace |
+|---|---|---|
+| Materias comunes | 17 temas | [PDF 37778](https://empleopublico.carm.es/publicaciones/37778.pdf) |
+| Materias específicas | 55 temas | [PDF 37779](https://empleopublico.carm.es/publicaciones/37779.pdf) |
+| Convocatoria | Bases y condiciones | [PDF 37776](https://empleopublico.carm.es/publicaciones/37776.pdf) |
+| Regulación de los ejercicios | Estructura y puntuación | [PDF 37777](https://empleopublico.carm.es/publicaciones/37777.pdf) |
+
+**Importante:** los documentos de materias comunes y específicas constituyen el programa de referencia. La convocatoria y sus posibles modificaciones prevalecen sobre cualquier material didáctico.
+
+---
+
 
 ## METODOLOGÍA
 
