@@ -1,21 +1,9 @@
-TABLA DE CONTENIDOS — PROGRAMA OFICIAL BFT06L24
-
-**Cuerpo Técnico · Ingeniería Técnica Industrial · Subgrupo A2**
-
-MICROCURSO INTENSIVO — OPOSICIÓN BFT06L24
+**MICROCURSO INTENSIVO — OPOSICIÓN BFT06L24**
 
 Ingeniería Técnica Industrial · Comunidad Autónoma de la Región de Murcia
 
 Preparación de la oposición de acceso libre al Cuerpo Técnico, Escala de Arquitectos Técnicos e Ingenieros Técnicos, opción Ingeniería Técnica Industrial (A2).
 
-ACCESO AL CURSO
-
-1. [Tabla de contenidos](Tabla-de-contenidos)
-   - Programa oficial completo: 17 temas comunes y 55 específicos.
-   - Enlaces a los documentos oficiales de cada materia.
-
-2. [UD1 — Contenidos comunes](UD1-Contenidos-comunes)
-   - Material de estudio, normativa, preguntas oficiales, test y ejercicios prácticos.
 
 ## DOCUMENTACIÓN OFICIAL DE LA CONVOCATORIA
 
@@ -24,6 +12,19 @@ ACCESO AL CURSO
 - [Programa de materias comunes](https://empleopublico.carm.es/publicaciones/37778.pdf)
 - [Programa de materias específicas](https://empleopublico.carm.es/publicaciones/37779.pdf)
 - [Ficha oficial de la convocatoria](https://empleopublico.carm.es/web/pagina?IDCONTENIDO=2340&IDTIPO=200&CODIGO_CUERPO=BFT06&CODIGO_CONVOCATORIA=BFT06L24&TIPO_ACCESO=L)
+
+Material oficial localizado
+
+| Examen | Convocatoria | Documento |
+|---|---|---|
+| Primer ejercicio: cuestionario tipo test | BFT06L19 (2024) | [Cuestionario oficial](https://empleopublico.carm.es/publicaciones/34207.pdf) |
+| Plantilla de respuestas | BFT06L19 (2024) | [Plantilla oficial](https://empleopublico.carm.es/publicaciones/34208.pdf) |
+| Segundo ejercicio: supuestos prácticos | BFT06L19 (2025) | [Cuestionarios oficiales](https://empleopublico.carm.es/publicaciones/39675.pdf) |
+| Ejercicio único: estabilización | BFT06C22 (2023) | [Cuestionario oficial](https://empleopublico.carm.es/publicaciones/33954.pdf) |
+
+Los ejercicios de estabilización se utilizarán como material complementario, diferenciándolos de las pruebas de acceso libre.
+
+
 
 **Documentación oficial y temario**
 
@@ -40,8 +41,7 @@ El programa consta de **72 temas: 17 comunes y 55 específicos**.
 
 ---
 
-
-## METODOLOGÍA
+**METODOLOGÍA**
 
 - Resúmenes esenciales y esquemas de memorización.
 - Normativa clave y documentación oficial.
