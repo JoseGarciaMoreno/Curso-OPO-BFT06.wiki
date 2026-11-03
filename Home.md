@@ -242,7 +242,7 @@ Se utilizarán preferentemente exámenes oficiales de la misma especialidad.
 
 Los ejercicios de estabilización se utilizarán como material complementario, diferenciándolos de las pruebas de acceso libre.
 
-### Cómo trabajaremos los exámenes
+____Cómo trabajaremos los exámenes____
 
 - Resolver las preguntas sin consultar previamente las respuestas.
 - Identificar el tema y la normativa relacionada.
@@ -257,7 +257,7 @@ También se revisarán periódicamente las nuevas publicaciones en:
 
 ---
 
-## 6. Formato del examen
+**6. Formato del examen**
 
 Según la regulación de los ejercicios de acceso libre:
 
@@ -285,92 +285,6 @@ Según la regulación de los ejercicios de acceso libre:
 
 La modalidad concreta deberá comprobarse siempre en las bases de la convocatoria y en las instrucciones del tribunal.
 
----
 
-## 7. Planificación intensiva
-
-El estudio se realizará de forma progresiva y flexible, adaptándose al tiempo disponible hasta el examen.
-
-| Etapa | Actividad |
-|---|---|
-| 1 | Estudio de materias comunes |
-| 2 | Estudio de materias específicas |
-| 3 | Resolución de preguntas oficiales |
-| 4 | Test y ejercicios prácticos |
-| 5 | Simulacros cronometrados |
-| 6 | Repaso de errores y memorización final |
-
-### Distribución orientativa del esfuerzo
-
-| Actividad | Dedicación |
-|---|---:|
-| Teoría esencial y esquemas | 25 % |
-| Preguntas de exámenes anteriores | 30 % |
-| Test de entrenamiento | 25 % |
-| Supuestos y ejercicios prácticos | 15 % |
-| Repaso de errores | 5 % |
-
-Los porcentajes son orientativos y podrán modificarse según los resultados obtenidos.
-
----
-
-## 8. Seguimiento del aprendizaje
-
-Se llevará un registro de los avances:
-
-| Bloque | Estado | Observaciones |
-|---|---|---|
-| Materias comunes (17 temas) | Pendiente | |
-| Específicos 1-20 | Pendiente | |
-| Específicos 21-47 | Pendiente | |
-| Específicos 48-55 | Pendiente | |
-| Simulacros finales | Pendiente | |
-
-También se mantendrá un registro de:
-
-- Porcentaje de aciertos.
-- Preguntas falladas.
-- Normativa que requiere repaso.
-- Conceptos que presentan mayor dificultad.
-- Temas que necesitan ejercicios adicionales.
-
----
-
-## 9. Estructura recomendada para GitHub Wiki
-
-Para facilitar la navegación y accesibilidad, se propone la siguiente organización:
-
-```text
-Home
-│
-├── 00. Información general
-│   ├── Convocatoria
-│   ├── Temario oficial
-│   └── Formato del examen
-│
-├── 01. Materias comunes
-│   ├── Tema 01
-│   ├── Tema 02
-│   └── ...
-│
-├── 02. Materias específicas
-│   ├── Tema 01
-│   ├── Tema 02
-│   └── ...
-│
-├── 03. Exámenes oficiales
-│   ├── Cuestionarios
-│   ├── Plantillas de respuestas
-│   └── Supuestos prácticos
-│
-├── 04. Tests de entrenamiento
-│
-├── 05. Ejercicios prácticos
-│
-├── 06. Simulacros
-│
-├── 07. Repasos y errores frecuentes
-│
-└── 08. Bibliografía y normativa
 
 *Material didáctico de preparación de la oposición BFT06L24. Los programas, las bases de la convocatoria y las disposiciones publicadas oficialmente por la CARM y el BORM constituyen las referencias para la preparación.*
