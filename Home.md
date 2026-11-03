@@ -1,14 +1,14 @@
-# TABLA DE CONTENIDOS — PROGRAMA OFICIAL BFT06L24
+TABLA DE CONTENIDOS — PROGRAMA OFICIAL BFT06L24
 
 **Cuerpo Técnico · Ingeniería Técnica Industrial · Subgrupo A2**
 
-# MICROCURSO INTENSIVO — OPOSICIÓN BFT06L24
+MICROCURSO INTENSIVO — OPOSICIÓN BFT06L24
 
-## Ingeniería Técnica Industrial · Comunidad Autónoma de la Región de Murcia
+Ingeniería Técnica Industrial · Comunidad Autónoma de la Región de Murcia
 
 Preparación de la oposición de acceso libre al Cuerpo Técnico, Escala de Arquitectos Técnicos e Ingenieros Técnicos, opción Ingeniería Técnica Industrial (A2).
 
-## ACCESO AL CURSO
+ACCESO AL CURSO
 
 1. **[Tabla de contenidos](Tabla-de-contenidos)**
    - Programa oficial completo: 17 temas comunes y 55 específicos.
@@ -39,6 +39,53 @@ Programa oficial: 72 temas.
 
 - Materias comunes: 17 temas.
 - Materias específicas: 55 temas.
+
+<html><body>
+<!--StartFragment--><h2 class="heading-element">Exámenes anteriores y ejercicios</h2><a id="user-content-5-exámenes-anteriores-y-ejercicios" class="anchor" aria-label="Permalink: 5. Exámenes anteriores y ejercicios" href="https://github.com/JoseGarciaMoreno/Curso-OPO-BFT06/wiki/Home/948e506894b2b21e10610fb87e8c9cbfc912569a#5-exámenes-anteriores-y-ejercicios"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a><p>Se utilizarán preferentemente exámenes oficiales de la misma especialidad.</p>
+<div class="markdown-heading"><h3 class="heading-element">Material oficial localizado</h3><a id="user-content-material-oficial-localizado" class="anchor" aria-label="Permalink: Material oficial localizado" href="https://github.com/JoseGarciaMoreno/Curso-OPO-BFT06/wiki/Home/948e506894b2b21e10610fb87e8c9cbfc912569a#material-oficial-localizado"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div>
+Examen | Convocatoria | Documento
+-- | -- | --
+Primer ejercicio: cuestionario tipo test | BFT06L19 (2024) | Cuestionario oficial
+Plantilla de respuestas | BFT06L19 (2024) | Plantilla oficial
+Segundo ejercicio: supuestos prácticos | BFT06L19 (2025) | Cuestionarios oficiales
+Ejercicio único: estabilización | BFT06C22 (2023) | Cuestionario oficial
+
+
+<p>Los ejercicios de estabilización se utilizarán como material complementario, diferenciándolos de las pruebas de acceso libre.</p>
+<div class="markdown-heading"><h3 class="heading-element">Cómo trabajaremos los exámenes</h3><a id="user-content-cómo-trabajaremos-los-exámenes" class="anchor" aria-label="Permalink: Cómo trabajaremos los exámenes" href="https://github.com/JoseGarciaMoreno/Curso-OPO-BFT06/wiki/Home/948e506894b2b21e10610fb87e8c9cbfc912569a#cómo-trabajaremos-los-exámenes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
+<li>Resolver las preguntas sin consultar previamente las respuestas.</li>
+<li>Identificar el tema y la normativa relacionada.</li>
+<li>Registrar los errores.</li>
+<li>Explicar brevemente por qué una respuesta es correcta.</li>
+<li>Repetir las preguntas falladas.</li>
+<li>Actualizar las soluciones cuando haya cambios legislativos.</li>
+</ul>
+<p>También se revisarán periódicamente las nuevas publicaciones en:</p>
+<p><a href="https://empleopublico.carm.es/" rel="nofollow">Portal de Empleo Público de la CARM</a></p><!--EndFragment-->
+</body>
+</html>Exámenes anteriores y ejercicios
+
+Se utilizarán preferentemente exámenes oficiales de la misma especialidad.
+Material oficial localizado
+Examen 	Convocatoria 	Documento
+Primer ejercicio: cuestionario tipo test 	BFT06L19 (2024) 	[Cuestionario oficial](https://empleopublico.carm.es/publicaciones/34207.pdf)
+Plantilla de respuestas 	BFT06L19 (2024) 	[Plantilla oficial](https://empleopublico.carm.es/publicaciones/34208.pdf)
+Segundo ejercicio: supuestos prácticos 	BFT06L19 (2025) 	[Cuestionarios oficiales](https://empleopublico.carm.es/publicaciones/39675.pdf)
+Ejercicio único: estabilización 	BFT06C22 (2023) 	[Cuestionario oficial](https://empleopublico.carm.es/publicaciones/33954.pdf)
+
+Los ejercicios de estabilización se utilizarán como material complementario, diferenciándolos de las pruebas de acceso libre.
+Cómo trabajaremos los exámenes
+
+    Resolver las preguntas sin consultar previamente las respuestas.
+    Identificar el tema y la normativa relacionada.
+    Registrar los errores.
+    Explicar brevemente por qué una respuesta es correcta.
+    Repetir las preguntas falladas.
+    Actualizar las soluciones cuando haya cambios legislativos.
+
+También se revisarán periódicamente las nuevas publicaciones en:
+
+[Portal de Empleo Público de la CARM](https://empleopublico.carm.es/)
 
 ---
 
