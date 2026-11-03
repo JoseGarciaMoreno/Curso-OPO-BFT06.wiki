@@ -2,6 +2,39 @@
 
 **Cuerpo Técnico · Ingeniería Técnica Industrial · Subgrupo A2**
 
+# MICROCURSO INTENSIVO — OPOSICIÓN BFT06L24
+
+## Ingeniería Técnica Industrial · Comunidad Autónoma de la Región de Murcia
+
+Preparación de la oposición de acceso libre al Cuerpo Técnico, Escala de Arquitectos Técnicos e Ingenieros Técnicos, opción Ingeniería Técnica Industrial (A2).
+
+## ACCESO AL CURSO
+
+1. **[Tabla de contenidos](Tabla-de-contenidos)**
+   - Programa oficial completo: 17 temas comunes y 55 específicos.
+   - Enlaces a los documentos oficiales de cada materia.
+
+2. **[UD1 — Contenidos comunes](UD1-Contenidos-comunes)**
+   - Material de estudio, normativa, preguntas oficiales, test y ejercicios prácticos.
+
+## DOCUMENTACIÓN OFICIAL DE LA CONVOCATORIA
+
+- [Convocatoria BFT06L24](https://empleopublico.carm.es/publicaciones/37776.pdf)
+- [Regulación de los ejercicios](https://empleopublico.carm.es/publicaciones/37777.pdf)
+- [Programa de materias comunes](https://empleopublico.carm.es/publicaciones/37778.pdf)
+- [Programa de materias específicas](https://empleopublico.carm.es/publicaciones/37779.pdf)
+- [Ficha oficial de la convocatoria](https://empleopublico.carm.es/web/pagina?IDCONTENIDO=2340&IDTIPO=200&CODIGO_CUERPO=BFT06&CODIGO_CONVOCATORIA=BFT06L24&TIPO_ACCESO=L)
+
+## METODOLOGÍA
+
+- Resúmenes esenciales y esquemas de memorización.
+- Normativa clave y documentación oficial.
+- Preguntas de exámenes anteriores.
+- Test de entrenamiento y supuestos prácticos.
+- Preguntas trampa, soluciones razonadas y repasos exprés.
+
+*Las preguntas se identificarán como oficiales, adaptadas o propuestas, según corresponda.*
+
 Programa oficial: 72 temas.
 
 - Materias comunes: 17 temas.
