@@ -50,18 +50,7 @@ Según la regulación de los ejercicios de acceso libre:
 - Mínimo de 5 puntos para superar el ejercicio.
 - Penalización de las respuestas incorrectas.
 
-**Fórmula de puntuación:**
-
-\[
-P = A - \frac{E}{n-1}
-\]
-
-Donde:
-
-- \(P\): puntuación resultante.
-- \(A\): número de respuestas acertadas.
-- \(E\): número de respuestas erróneas.
-- \(n\): número de alternativas de respuesta.
+---
 
 **Segundo ejercicio — Supuestos y prueba práctica**
 
@@ -74,7 +63,7 @@ Donde:
 
 ---
 
-## DOCUMENTACIÓN OFICIAL Y TEMARIO
+DOCUMENTACIÓN OFICIAL Y TEMARIO
 
 El programa oficial consta de **72 temas**, distribuidos en dos programas:
 
@@ -87,7 +76,7 @@ La numeración oficial de los temas comunes y específicos se mantiene separada,
 
 ---
 
-## ESTRUCTURA DEL MICROCURSO
+ESTRUCTURA DEL MICROCURSO
 
 Organizaremos el estudio en cuatro grandes bloques didácticos:
 
@@ -102,13 +91,13 @@ Esta distribución es didáctica y facilita la organización del estudio. No rep
 
 ---
 
-## PARTE I — MATERIAS COMUNES (17 TEMAS)
+PARTE I — MATERIAS COMUNES (17 TEMAS)
 
 **Fuente:** Orden de 27 de abril de 2016. Anexo II, Cuerpo Técnico.
 
 El estudio de esta parte comprenderá los 17 temas del programa oficial, incluyendo sus contenidos completos y la normativa vigente relacionada.
 
-## PARTE II — MATERIAS ESPECÍFICAS (55 TEMAS)
+PARTE II — MATERIAS ESPECÍFICAS (55 TEMAS)
 
 **Fuente:** Orden de 9 de febrero de 2018. Programa específico del Cuerpo Técnico, Escala de Arquitectos Técnicos e Ingenieros Técnicos, opción Ingeniería Técnica Industrial.
 
@@ -118,7 +107,7 @@ Los títulos completos de ambas partes, junto con los enlaces a la documentació
 
 ---
 
-## METODOLOGÍA DE PREPARACIÓN
+METODOLOGÍA DE PREPARACIÓN
 
 Cada unidad didáctica se desarrollará con un enfoque intensivo, sintético y orientado al examen:
 
@@ -139,27 +128,8 @@ Cada unidad didáctica se desarrollará con un enfoque intensivo, sintético y o
 - **[PROPUESTA]** Preguntas y ejercicios elaborados específicamente para el microcurso.
 
 Se distinguirán siempre las preguntas oficiales de las elaboradas para practicar. La normativa se contrastará con su versión vigente, aunque el examen utilizado como referencia sea de una convocatoria anterior.
----
-
-# Microcurso intensivo — BFT06L24
-## Ingeniería Técnica Industrial · Comunidad Autónoma de la Región de Murcia
-
-> **Objetivo:** preparar de forma intensiva y práctica las pruebas selectivas de acceso libre al Cuerpo Técnico, Escala de Arquitectos Técnicos e Ingenieros Técnicos, opción Ingeniería Técnica Industrial (A2), código BFT06L24.
->
-> **Enfoque:** teoría mínima imprescindible, preguntas de exámenes anteriores, entrenamiento tipo test y resolución de supuestos prácticos.
 
 ---
-
-## 1. Identificación de la oposición
-
-- **Administración:** Comunidad Autónoma de la Región de Murcia (CARM).
-- **Cuerpo:** Técnico.
-- **Escala:** Arquitectos Técnicos e Ingenieros Técnicos.
-- **Opción:** Ingeniería Técnica Industrial.
-- **Código:** BFT06L24.
-- **Subgrupo:** A2.
-- **Turno:** acceso libre.
-- **Plazas convocadas:** 5.
 
 **Ficha oficial de la convocatoria:**
 
@@ -182,7 +152,7 @@ El programa consta de **72 temas: 17 comunes y 55 específicos**.
 
 ---
 
-## 3. Estructura del microcurso
+3. Estructura del microcurso
 
 Organizaremos el estudio en cuatro grandes bloques:
 
@@ -197,7 +167,7 @@ Esta distribución es didáctica y no representa una ponderación oficial de las
 
 ---
 
-## 4. Metodología de trabajo
+4. Metodología de trabajo
 
 El curso tendrá un enfoque eminentemente práctico.
 
@@ -213,7 +183,7 @@ Cada tema se desarrollará mediante los siguientes apartados:
 8. **Soluciones razonadas:** explicación breve de las respuestas.
 9. **Repaso exprés:** ficha final con lo imprescindible para memorizar.
 
-### Identificación de las preguntas
+Identificación de las preguntas
 
 Se distinguirán tres categorías:
 
@@ -227,11 +197,11 @@ Las preguntas antiguas se contrastarán con la normativa vigente para evitar apr
 
 ---
 
-## 5. Exámenes anteriores y ejercicios
+5. Exámenes anteriores y ejercicios
 
 Se utilizarán preferentemente exámenes oficiales de la misma especialidad.
 
-### Material oficial localizado
+Material oficial localizado
 
 | Examen | Convocatoria | Documento |
 |---|---|---|
@@ -261,7 +231,7 @@ También se revisarán periódicamente las nuevas publicaciones en:
 
 Según la regulación de los ejercicios de acceso libre:
 
-### Primer ejercicio
+Primer ejercicio
 
 - Cuestionario de hasta 125 preguntas tipo test.
 - Un minuto por pregunta.
@@ -272,7 +242,7 @@ Según la regulación de los ejercicios de acceso libre:
 
 **Puntuación = aciertos − (errores / (número de alternativas − 1))**
 
-### Segundo ejercicio
+Segundo ejercicio
 
 - Supuestos prácticos y prueba práctica.
 - Aplicación de conocimientos técnicos y normativos.
