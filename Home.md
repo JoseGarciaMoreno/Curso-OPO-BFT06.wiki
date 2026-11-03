@@ -137,7 +137,7 @@ Se distinguirán siempre las preguntas oficiales de las elaboradas para practica
 
 ---
 
-## 2. Documentación oficial y temario
+## Documentación oficial y temario
 
 El programa consta de **72 temas: 17 comunes y 55 específicos**.
 
@@ -152,7 +152,7 @@ El programa consta de **72 temas: 17 comunes y 55 específicos**.
 
 ---
 
-3. Estructura del microcurso
+**Estructura del microcurso**
 
 Organizaremos el estudio en cuatro grandes bloques:
 
@@ -167,7 +167,7 @@ Esta distribución es didáctica y no representa una ponderación oficial de las
 
 ---
 
-4. Metodología de trabajo
+**Metodología de trabajo**
 
 El curso tendrá un enfoque eminentemente práctico.
 
@@ -227,7 +227,7 @@ También se revisarán periódicamente las nuevas publicaciones en:
 
 ---
 
-**6. Formato del examen**
+**Formato del examen**
 
 Según la regulación de los ejercicios de acceso libre:
 
