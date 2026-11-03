@@ -6,18 +6,6 @@ Preparación intensiva de la oposición de acceso libre al **Cuerpo Técnico, Es
 
 ---
 
-ACCESO AL CURSO
-
-1. **[DOCUMENTACIÓN OFICIAL Y MATERIAL DE EXAMEN](Documentacion-oficial-y-examenes)**
-
-   Convocatoria, regulación de los ejercicios, programas oficiales, exámenes anteriores, supuestos prácticos y plantillas de respuestas.
-
-2. **[TABLA DE CONTENIDOS — LOS 72 TEMAS](Tabla-de-contenidos)**
-
-   Índice completo del programa oficial: 17 temas de materias comunes y 55 temas de materias específicas. Cada tema incluirá enlaces a los documentos oficiales y a la normativa de estudio correspondiente.
-
----
-
 DOCUMENTACIÓN OFICIAL DE LA CONVOCATORIA
 
 | Documento | Contenido | Enlace |
