@@ -1,4 +1,4 @@
-# Tema específico 1. La industria española: evolución y características actuales
+**Tema específico 1. La industria española: evolución y características actuales**
 
 > **Programa:** Orden de 9 de febrero de 2018, programa específico del Cuerpo Técnico, opción Ingeniería Técnica Industrial (BFT06).
 > **Enunciado del tema:** *La industria española, evolución y características actuales. Análisis de las principales variables industriales. Evolución en los últimos diez años.*
@@ -12,7 +12,7 @@
 
 ---
 
-## 1. Resumen del tema
+**1. Resumen del tema**
 
 **1.1. Concepto y delimitación estadística**
 
@@ -158,7 +158,7 @@ Otros datos recientes:
 
 ---
 
-## 2. Esquemas y tablas para memorizar
+**2. Esquemas y tablas para memorizar**
 
 **2.1. Cifras clave (con año de referencia)**
 
@@ -315,7 +315,7 @@ A) La EPA usa solo CNAE-2025 desde el T1 de 2026, sin doble codificación. B) La
 
 ---
 
-## 4. Ejercicios prácticos (PROPUESTA-CURSO)
+4. Ejercicios prácticos (PROPUESTA-CURSO)
 
 **Ejercicio 1. Estructura sectorial (EEE 2024).**
 Datos (M€ de cifra de negocios): B 6.699; C 710.363; D 113.829; E 26.935; total 857.826. Personal ocupado: C 2.188.022; D 46.307; total 2.434.211.
@@ -388,7 +388,7 @@ a) ¿Cuántos puntos y qué incremento relativo requiere llegar al 20 %? b) ¿Y 
 
 ---
 
-## 6. Soluciones
+6. Soluciones
 
 **Test (PROPUESTA-CURSO)**
 
