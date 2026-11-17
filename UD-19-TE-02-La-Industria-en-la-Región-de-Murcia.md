@@ -125,161 +125,27 @@ La distribución geográfica de la actividad industrial en la Región responde a
 **Esquema de síntesis: Comportamiento de la balanza comercial industrial murciana**
 
 COMERCIO EXTERIOR DE MERCANCÍAS DE LA REGIÓN DE MURCIA
+
 ├── CAPÍTULO ENERGÉTICO (Refino y Gas - Escombreras)
+
 │    ├── Importaciones: Petróleo crudo y gas natural (altísimo volumen y valor).
+
 │    ├── Exportaciones: Combustibles refinados y lubricantes (liderazgo exportador).
+
 │    └── Saldo energético: DEFICITARIO (determina el déficit de la balanza global).
+
 │
+
 └── CAPÍTULO NO ENERGÉTICO (Agroindustria, Química/Plásticos, Mueble, Metal)
+
 ├── Exportaciones: Conservas, zumos, cárnica, químicos, plásticos, muebles.
+
 ├── Importaciones: Maquinaria, bienes de equipo y semimanufacturas.
+
 └── Saldo no energético: CLARAMENTE SUPERAVITARIO.
 
-```markdown
-# Tema específico 2. La Industria en la Región de Murcia. Participación de la actividad industrial en el conjunto de la economía nacional y autonómica: Valor añadido, empleo, balanza comercial. Factores de localización industrial.
-
-**Fecha de actualización del material:** noviembre de 2026  
-**Fuente del programa:** Orden de 9 de febrero de 2018, de la Consejería de Hacienda y Administraciones Públicas (BORM n.º 36, de 13 de febrero de 2018). Programa específico del Cuerpo Técnico, opción Ingeniería Técnica Industrial (BFT06).  
-**Nota de rigor metodológico y fuentes:** Conforme a las instrucciones del curso, al no realizarse consultas en tiempo real sobre las series coyunturales más recientes publicadas en 2025-2026, las magnitudes macroeconómicas aquí recogidas corresponden a rangos estructurales consolidados de la Contabilidad Regional de España (CRE - INE), la Encuesta de Población Activa (EPA - INE), la Estadística Estructural de Empresas (INE) y DataComex (Secretaría de Estado de Comercio), correspondientes al periodo de referencia **2021-2024** (series sujetas a revisiones estadísticas periódicas por parte del INE y AEAT). Se marca con el símbolo `†` cualquier dato procedente de síntesis de informes secundarios (CES de la Región de Murcia o CROEM) para su debido contraste en los portales oficiales enlazados. Ninguna pregunta o ejercicio de este documento pertenece a convocatorias oficiales verificadas; todos se etiquetan como **PROPUESTA-CURSO** (elaboración propia orientada al estilo de las pruebas de la CARM).
-
 ---
-
-**1.1. RESUMEN DEL TEMA**
-
-**A. Marco competencial y normativo básico**
-
-* **Constitución Española de 1978 (CE, vigente desde el 29 de diciembre de 1978):**
-  * El **artículo 149.1.13.ª** reserva al Estado la competencia exclusiva sobre las *bases y coordinación de la planificación general de la actividad económica*.
-  * El **artículo 149.1.25.ª** atribuye al Estado las *bases del régimen minero y energético*.
-  * El **artículo 148.1.13.ª** permite a las Comunidades Autónomas asumir competencias en el *fomento del desarrollo económico de la Comunidad Autónoma dentro de los objetivos marcados por la política económica nacional*.
-* **Estatuto de Autonomía para la Región de Murcia (Ley Orgánica 4/1982, de 9 de junio; BOE n.º 146, de 19 de junio de 1982; texto consolidado vigente):**
-  * **Artículo 10.Uno.11:** Atribuye a la Comunidad Autónoma de la Región de Murcia (CARM) la competencia exclusiva en *fomento del desarrollo económico de la Región de Murcia, dentro de los objetivos marcados por la política económica nacional*.
-  * **Artículo 10.Uno.12:** Atribuye a la CARM la competencia exclusiva en materia de **industria**, *sin perjuicio de lo que determinen las normas del Estado por razones de seguridad, sanitarias o de interés militar y las normas relacionadas con las industrias que estén sujetas a la legislación de minas, hidrocarburos y energía nuclear*.
-  * **Artículo 11.4:** Competencia de desarrollo legislativo y ejecución en *régimen minero y energético*, en el marco de la legislación básica del Estado.
-* **Normativa estatal de ordenación y seguridad industrial:**
-  * **Ley 21/1992, de 16 de julio, de Industria** (BOE n.º 176, de 23 de julio de 1992; vigente con modificaciones posteriores como la Ley 25/2009 y el Real Decreto-ley 20/2018): Establece las bases de la ordenación industrial, la libertad de establecimiento, el Registro Integrado Industrial (RII) y el sistema de seguridad y calidad industrial.
-* **Instrumentos institucionales y de planificación regional:**
-  * **Instituto de Fomento de la Región de Murcia (INFO):** Entidad de derecho público adscrita a la Consejería competente en materia de industria (creada por Ley 2/1986, de 24 de mayo), encargada de la promoción industrial, atracción de inversiones, suelo industrial, innovación e internacionalización.
-  * **Dirección General competente en materia de Energía y Actividad Industrial y Minera:** Órgano directivo de la CARM responsable de la autorización, registro, control metrológico, seguridad industrial e inspección de instalaciones.
-
----
-
-**B. Caracterización estructural de la industria en la Región de Murcia**
-
-La industria murciana se caracteriza por una **marcada dualidad estructural** y una especialización superior a la media española en actividades vinculadas a la transformación de recursos primarios y al complejo energético-petroquímico:
-
-1. **Dualidad empresarial y tecnológica:**
-   * **Tejido mayoritario de pymes:** Más del **98 %** de las empresas industriales de la Región de Murcia tienen menos de 250 trabajadores (con fuerte predominio de microempresas y pequeñas empresas de menos de 50 trabajadores) (DIRCE - INE, referencia estructural 2022-2023).
-   * **Núcleo de grandes empresas tractoras:** Un reducido grupo de grandes compañías (250 o más asalariados) concentra una elevada proporción de la cifra de negocios, las exportaciones y el gasto interno en I+D+i (destacando el polo químico-energético de Cartagena, la construcción naval y grandes grupos agroalimentarios).
-2. **Especialización sectorial (CNAE-2009):**
-   * **Industria agroalimentaria (Divisiones 10 y 11 CNAE):** Constituye el pilar histórico y principal empleador del sector secundario murciano (conservas vegetales, zumos, congelados, industrias cárnicas, vinos y alimentación animal). Aporta en torno al **28 % – 32 %** del empleo industrial regional y cerca del **25 % – 28 %** del Valor Añadido Bruto (VAB) manufacturero (`†` informes CES Región de Murcia / CREM, serie estructural 2021-2023).
-   * **Refino de petróleo, industria química y plásticos (Divisiones 19, 20 y 22 CNAE):** Concentrada fundamentalmente en el Valle de Escombreras (Cartagena). Se caracteriza por su altísima intensidad de capital, elevada cifra de negocios y máxima productividad aparente del trabajo (refinería de Repsol, plantas químicas de SABIC, Fertiberia, Ilboc, etc.).
-   * **Fabricación de muebles y madera (Divisiones 16 y 31 CNAE):** Clúster territorial consolidado en el Altiplano (Yecla), con fuerte vocación exportadora.
-   * **Metalurgia, productos metálicos, maquinaria y construcción naval (Divisiones 24, 25, 28 y 30 CNAE):** Destaca la construcción naval militar y reparaciones en Cartagena (Navantia), la industria auxiliar de mantenimiento mecánico del polo de Escombreras y la fabricación de maquinaria y sistemas de riego tecnificado para la agricultura.
-   * **Otras ramas relevantes:** Industria farmacéutica y biotecnológica, calzado y curtidos (Alhama de Murcia, Caravaca de la Cruz) y extracción/transformación de piedra natural y mármol (Cehegín y comarca del Noroeste).
-
----
-
-**C. Participación de la actividad industrial en la economía nacional y autonómica**
-
-En la Contabilidad Regional de España (CRE - INE) se distingue entre el **Sector Industrial total** (Secciones B, C, D y E de la CNAE-2009: industrias extractivas, industria manufacturera, suministro de energía eléctrica/gas/vapor y suministro de agua/saneamiento) y la **Industria Manufacturera** (Sección C).
-
-1. **Valor Añadido Bruto (VAB):**
-   * **Peso en la economía regional:** El VAB del sector industrial total (Secciones B-E) supone en la Región de Murcia aproximadamente entre el **18,5 % y el 20,5 %** del VAB total regional (CRE - INE, referencia 2021-2023, serie sometida a revisiones contables periódicas), situándose **por encima de la media nacional española** (que oscila entre el **16,5 % y el 17,5 %** del VAB total de España).
-   * **Peso de la industria manufacturera (Sección C):** Representa en torno al **13,5 % – 15,0 %** del VAB regional en Murcia, frente al **12,0 % – 13,0 %** de media en España.
-   * **Contribución al VAB industrial nacional:** La Región de Murcia aporta alrededor del **2,9 % – 3,2 %** del VAB industrial total de España, cifra acorde con su peso demográfico nacional (~3,2 % de la población española).
-   * **Productividad aparente (VAB por ocupado):** La productividad media de la industria murciana supera ampliamente al resto de macrosectores regionales (agricultura, construcción y servicios) gracias al tirón del refino, la química y la generación eléctrica. Sin embargo, dentro de la industria manufacturera tradicional (agroalimentaria, mueble, calzado), la productividad por trabajador se sitúa ligeramente por debajo del promedio manufacturero español debido al menor tamaño medio empresarial.
-
-2. **Empleo industrial:**
-   * **Peso sobre la ocupación total (EPA - INE):** La población ocupada en el sector industrial en la Región de Murcia representa aproximadamente entre el **13,5 % y el 15,0 %** del total de ocupados regionales (en torno a 88.000 – 98.000 ocupados según trimestres de la EPA 2022-2024), porcentaje superior a la media nacional de ocupación industrial (entre el **12,5 % y el 13,5 %** en España).
-   * **Calidad y estabilidad del empleo:** El empleo industrial murciano presenta una elevada tasa de asalarización, menor temporalidad y estacionalidad que el sector agrario o la hostelería, remuneraciones medias superiores al promedio regional y una demanda creciente de perfiles técnicos cualificados (ingeniería, automatización, mantenimiento preventivo/predictivo, eficiencia energética y calidad).
-
-3. **Balanza comercial y sector exterior (DataComex / AEAT / CREM):**
-   * **Elevado grado de apertura:** La Región de Murcia muestra una propensión exportadora superior al promedio nacional, siendo las manufacturas y productos industriales transformados el motor de sus ventas al exterior (más del **70 % – 75 %** del valor exportado si se suman agroindustria, combustibles refinados, productos químicos/plásticos y manufacturas diversas; `†` informes de comercio exterior CREM / ICEX).
-   * **Estructura de las exportaciones:** Lideradas por los productos agroalimentarios procesados (conservas, zumos, preparados alimenticios), combustibles y aceites minerales refinados (procedentes de Escombreras) y productos químicos y materias plásticas.
-   * **Estructura de las importaciones:** Fuertemente condicionadas por la adquisición en el exterior de **materias primas energéticas (petróleo crudo y gas natural)** necesarias para abastecer la refinería de Cartagena, la planta de regasificación y las centrales térmicas de ciclo combinado.
-   * **Saldo comercial y tasa de cobertura:** Como consecuencia del elevado valor de las importaciones de crudo y gas (muy sensible a las fluctuaciones internacionales del precio del barril de Brent y del tipo de cambio euro/dólar), la **balanza comercial global** de la Región de Murcia registra habitualmente un **déficit comercial estructural** (tasa de cobertura global generalmente entre el **80 % y el 95 %**). No obstante, si se excluye el capítulo energético, la Región presenta un **superávit comercial estructural muy significativo** impulsado por el sector agroindustrial y manufacturero.
-
----
-
-**D. Factores de localización industrial en la Región de Murcia**
-
-La distribución geográfica de la actividad industrial en la Región responde a factores físicos, infraestructurales, de aglomeración e institucionales:
-
-1. **Factores físicos y disponibilidad de recursos:**
-   * **Proximidad a materias primas agrarias:** La producción hortofrutícola de las vegas del río Segura (Vega Alta, Media y Baja) y del Valle del Guadalentín explica la implantación histórica de la industria conservera, de zumos y congelados en municipios como Molina de Segura, Alcantarilla, Cieza, Archena, Lorca y Torre-Pacheco.
-   * **Condiciones portuarias naturales:** La dársena de Escombreras (Puerto de Cartagena) dispone de un abrigo natural y gran calado que permite el atraque de grandes petroleros y buques metaneros, factor determinante para la localización del complejo petroquímico, energético y naval.
-   * **Restricción hídrica:** El déficit hídrico estructural de la cuenca del Segura limita la implantación de industrias muy intensivas en agua y ha incentivado el desarrollo de una potente industria auxiliar especializada en desalación, depuración y reutilización de aguas.
-2. **Infraestructuras de transporte y nodos logísticos:**
-   * **Red viaria de alta capacidad:** El eje del Corredor Mediterráneo por carretera (**Autovía A-7**) y la conexión hacia el centro peninsular (**Autovía A-30** Albacete-Murcia-Cartagena) articulan los principales parques industriales regionales.
-   * **Infraestructura portuaria:** El Puerto de Cartagena figura entre los primeros puertos españoles por volumen total de tráfico de mercancías (especialmente graneles líquidos y sólidos).
-   * **Conectividad ferroviaria:** Tradicional cuello de botella por la falta de ancho estándar europeo para mercancías, actualmente en proceso de mejora mediante la ejecución del **Corredor Mediterráneo** y el desarrollo de las Zonas de Actividades Logísticas (ZAL) de Murcia y Cartagena.
-3. **Economías de aglomeración y distritos industriales (clústeres):**
-   * **Área Metropolitana de Murcia (Murcia, Alcantarilla, Molina de Segura, Las Torres de Cotillas, Santomera):** Concentra la mayor densidad de suelo industrial urbanizado y pymes manufactureras (Polígono Industrial Oeste, Base 2000, La Serreta, El Tapiado), beneficiándose de economías externas de proximidad, servicios avanzados y mercado laboral amplio.
-   * **Comarca del Campo de Cartagena:** Especialización en industria pesada, refino, química básica, energía, naval y metalmecánica auxiliar (Valle de Escombreras, Cabezo Beaza, Los Camachos).
-   * **Altiplano (Yecla):** Distrito industrial marshalliano especializado en el mueble, tapicería y madera.
-   * **Valle del Guadalentín (Lorca, Alhama de Murcia, Totana):** Especialización cárnica, agroalimentaria, curtidos, calzado y grandes desarrollos de suelo industrial (Parque Industrial de Alhama).
-4. **Factores institucionales y ecosistema de I+D+i:**
-   * Red de **Centros Tecnológicos de la Región de Murcia** (CTNC - Conserva, CETEM - Mueble y Madera, CTMetal, CETENMA - Energía y Medio Ambiente, CTC - Construcción, CETEC - Calzado), que actúan como catalizadores de transferencia tecnológica para las pymes.
-   * Disponibilidad de suelo industrial urbanizado, simplificación administrativa y líneas de incentivos del INFO.
-
----
-
-**E. Enlaces a fuentes oficiales de referencia**
-
-* Instituto Nacional de Estadística (INE — Contabilidad Regional de España, EPA, DIRCE): https://www.ine.es
-* Centro Regional de Estadística de Murcia (CREM): https://econet.carm.es
-* Secretaría de Estado de Comercio — DataComex (Comercio Exterior): https://datacomex.comercio.gob.es
-* Instituto de Fomento de la Región de Murcia (INFO): https://www.institutofomentomurcia.es
-* Boletín Oficial de la Región de Murcia (BORM): https://www.borm.es
-
----
-
-**1.2. ESQUEMAS Y TABLAS DE MEMORIZACIÓN**
-
-**Tabla 1. Indicadores macroeconómicos comparados (Región de Murcia vs. España)**
-
-| Indicador estructural | Región de Murcia (rango ref.) | Media España (rango ref.) | Fuente oficial / Periodo |
-| :--- | :--- | :--- | :--- |
-| **Peso VAB Industria total (CNAE B-E) sobre VAB total** | 18,5 % – 20,5 % | 16,5 % – 17,5 % | Contabilidad Regional (INE, 2021-2023) |
-| **Peso VAB Manufacturera (CNAE C) sobre VAB total** | 13,5 % – 15,0 % | 12,0 % – 13,0 % | Contabilidad Regional (INE, 2021-2023) |
-| **Aportación al VAB industrial nacional** | 2,9 % – 3,2 % | 100 % | Contabilidad Regional (INE, 2021-2023) |
-| **Peso Empleo Industrial sobre ocupación total** | 13,5 % – 15,0 % | 12,5 % – 13,5 % | EPA (INE, 2022-2024) |
-| **Porcentaje de pymes (< 250 asalariados)** | > 98 % | > 98 % | DIRCE (INE, 2022-2023) |
-| **Saldo balanza comercial global** | Deficitario (cobertura ~80-95 %) | Deficitario | DataComex / AEAT (impacto crudo) |
-| **Saldo balanza comercial no energética** | Superavitario | Equilibrado / Superavitario | DataComex / CREM |
-
-**Tabla 2. Mapa de localización y especialización industrial por comarcas**
-
-| Comarca / Eje territorial | Municipios principales | Especialización industrial | Factor clave de localización |
-| :--- | :--- | :--- | :--- |
-| **Campo de Cartagena** | Cartagena (Escombreras) | Refino, petroquímica, energía, naval, metal | Puerto natural profundo, tráfico marítimo de crudo/gas |
-| **Área Metropolitana de Murcia** | Murcia, Alcantarilla, Molina de Segura, Las Torres de Cotillas | Agroalimentaria, envases/plásticos, química ligera, logística | Economías de aglomeración, nudo A-7/A-30, huerta del Segura |
-| **Altiplano** | Yecla | Mueble, madera y tapicería | Distrito industrial marshalliano, mano de obra especializada, CETEM |
-| **Valle del Guadalentín** | Lorca, Alhama de Murcia, Totana | Cárnica, agroalimentaria, calzado, grandes parques industriales | Cabaña ganadera, disponibilidad de suelo junto a A-7 |
-| **Vega Alta y Media** | Cieza, Archena, Blanca | Conservas vegetales, congelados, zumos | Cercanía a materia prima hortofrutícola perecedera |
-| **Noroeste** | Cehegín, Caravaca de la Cruz | Mármol/piedra natural, calzado | Recursos mineros locales (canteras) y tradición manufacturera |
-
-**Esquema de síntesis: Comportamiento de la balanza comercial industrial murciana**
-
-
-```
-
-COMERCIO EXTERIOR DE MERCANCÍAS DE LA REGIÓN DE MURCIA
-├── CAPÍTULO ENERGÉTICO (Refino y Gas - Escombreras)
-│    ├── Importaciones: Petróleo crudo y gas natural (altísimo volumen y valor).
-│    ├── Exportaciones: Combustibles refinados y lubricantes (liderazgo exportador).
-│    └── Saldo energético: DEFICITARIO (determina el déficit de la balanza global).
-│
-└── CAPÍTULO NO ENERGÉTICO (Agroindustria, Química/Plásticos, Mueble, Metal)
-├── Exportaciones: Conservas, zumos, cárnica, químicos, plásticos, muebles.
-├── Importaciones: Maquinaria, bienes de equipo y semimanufacturas.
-└── Saldo no energético: CLARAMENTE SUPERAVITARIO.
-
-```
-
----
-
+# 2. EJERCICIOS 
 **2. EJERCICIOS TIPO EXAMEN (PROPUESTA-CURSO)**
 
 *Nota: Todas las preguntas tipo test, ejercicios prácticos y cuestiones trampa siguientes son de elaboración propia (**PROPUESTA-CURSO**), redactadas siguiendo el formato y nivel técnico de las oposiciones al Cuerpo Técnico, opción Ingeniería Técnica Industrial, de la CARM.*
@@ -535,5 +401,3 @@ El titular de una nueva instalación industrial de almacenamiento de productos q
    * *Foco de error:* El art. 10.Uno.12 del Estatuto de Autonomía establece expresamente la salvedad de *«lo que determinen las normas del Estado por razones de seguridad, sanitarias o de interés militar...»*. Por tanto, la reglamentación técnica de seguridad industrial (REBT, RITE, APQ, equipos a presión) es competencia normativa básica del Estado.
 5. **Confundir el peso de las grandes empresas en facturación con su peso en número de empresas:**
    * *Foco de error:* Aunque Murcia cuenta con grandes complejos industriales tractores (Repsol, Navantia, Sabic, grandes grupos alimentarios), en términos de **número de empresas**, más del **98 %** del tejido industrial murciano son pymes.
-
-```
