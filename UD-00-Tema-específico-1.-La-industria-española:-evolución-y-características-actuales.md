@@ -351,7 +351,7 @@ a) ¿Cuántos puntos y qué incremento relativo requiere llegar al 20 %? b) ¿Y 
 
 ---
 
-## 5. Preguntas trampa
+5. Preguntas trampa
 
 1. **Industria ≠ manufactura ≠ «industria y energía».**
    - Industria = B–E. Manufactura = C. En contabilidad nacional, «industria» incluye energía y agua.
